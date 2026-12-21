@@ -391,3 +391,52 @@
 .sheet tbody tr.pick:hover:not(.picked) td {
   background: color-mix(in oklab, var(--primary) 4%, var(--background));
 }
+
+/* The privacy page: headings and paragraphs with no classes of their own. */
+.legal {
+  display: flex;
+  max-width: 42rem;
+  flex-direction: column;
+  gap: 1rem;
+  line-height: 1.65;
+}
+.legal h1 {
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+.legal h2 {
+  margin-top: 2rem;
+  border-top: 1.5px solid var(--rule);
+  padding-top: 1.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.legal h3 {
+  margin-top: 1rem;
+  font-size: 1.1875rem;
+  font-weight: 600;
+}
+.legal small {
+  font-family: var(--font-mono);
+  color: var(--muted-foreground);
+}
+.legal a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.legal ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.legal button {
+  min-height: 44px;
+  border: 1.5px solid var(--rule);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.legal button:hover {
+  background: var(--accent);
+}

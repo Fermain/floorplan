@@ -176,7 +176,7 @@ While you draw, the plan also warns about:
 - **Download:** the project menu can export the plan as SVG or download the whole project as a JSON file. **Open file** in the project list loads a project file back in.
 - **Import:** on the Project page you can bring in a plot boundary (GeoJSON or KML, in metres) and ground levels (a heightfield JSON file). You can also set the latitude, longitude and north bearing used for the sun.
 
-Nothing is sent to a server.
+Nothing you draw is sent to a server. The public pages of [floorplan.ferma.in](https://floorplan.ferma.in/privacy) count visits with Google Analytics, for visitors who agree to it. The app itself does not, and a copy you run yourself never does.
 
 ## Keyboard and mouse
 

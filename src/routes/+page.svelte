@@ -3,6 +3,7 @@
   import ArrowRight from '@lucide/svelte/icons/arrow-right'
   import { EXAMPLES } from '$lib/examples'
   import { exampleHref } from '$lib/routes/links'
+  import Analytics from '$lib/components/marketing/Analytics.svelte'
   import SheetHeading from '$lib/components/marketing/SheetHeading.svelte'
 
   const REPO = 'https://github.com/Fermain/floorplan'
@@ -142,6 +143,8 @@
   const sheet = (n: number, name: string) => `Sheet ${String(n).padStart(2, '0')} · ${name}`
   const afterTour = 3 + tour.length
 </script>
+
+<Analytics />
 
 <svelte:head>
   <title>Floorplan: house design, priced and checked as you draw</title>
@@ -337,6 +340,7 @@
           <a href={REPO} rel="noreferrer" class="hover:underline">Source on GitHub</a>
           <a href="#community" class="hover:underline">For the community</a>
           <a href={PRO} class="hover:underline">Floorplan Pro</a>
+          <a href={resolve('/privacy')} class="hover:underline">Privacy</a>
         </div>
       </div>
       <div class="flex flex-wrap items-center justify-between gap-4 border-t border-[#3a4452] pt-5 font-mono text-xs tracking-[0.06em] uppercase">
